@@ -1,9 +1,11 @@
 ---
 name: modern-css-engineering
 description: Production-grade CSS engineering skill for creating, refactoring, reviewing, debugging, optimizing, and modernizing CSS across component systems, React/MERN applications, design systems, CMS storefronts, Salla themes, RTL/LTR interfaces, responsive layouts, animations, forms, print styles, and progressive-enhancement workflows.
-version: 1.0.0
-last_reviewed: 2026-07-27
-language: en
+license: MIT
+metadata:
+  version: "1.0.0"
+  last_reviewed: "2026-07-27"
+  language: en
 ---
 
 # Modern CSS Engineering Skill

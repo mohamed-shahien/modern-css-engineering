@@ -20,4 +20,4 @@ It covers:
 ## Install
 
 ```bash
-npx skills add YOUR_GITHUB_USERNAME/modern-css-engineering
+npx skills add mohamed-shahien/modern-css-engineering
